@@ -1,7 +1,6 @@
-package oop;
+package Encapsulation;
 class Person{
     //datamember
-
     //accessmodifier
     public int id;
     public String name;
